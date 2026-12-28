@@ -1,1135 +1,503 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cremas Delivery — Catálogo Oficial</title>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5FVT64PF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
+  <!-- Event snippet for Visualização de página (2) conversion page -->
+  <script>
+    gtag('event', 'conversion', {
+        'send_to': 'AW-18645604132/smJjCIuAnNMdEKSu9bpF',
+        'value': 1.0,
+        'currency': 'BRL'
+    });
+  </script>
+
+  <!-- Event snippet for Visualização de página (2) conversion page
+  In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-18645604132/smJjCIuAnNMdEKSu9bpF',
+          'value': 1.0,
+          'currency': 'BRL',
+          'event_callback': callback
+      });
+      return false;
+    }
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Gecore Comercial Distribuidora LTDA — CNPJ 27.238.815/0001-60 (Vistoria Cautelar BR)">
+  <meta name="copyright" content="Gecore Comercial Distribuidora LTDA - CNPJ 27.238.815/0001-60">
+  <title>Vistoria Cautelar BR | Portal Editorial de Orientação Veicular 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+          colors: {
+            brand: { 50: '#eff6ff', 100: '#dbeafe', 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 900: '#1e3a8a' },
+            dark: { 800: '#1e293b', 900: '#0f172a', 950: '#020617' }
+          }
+        }
+      }
+    }
+  </script>
   <style>
-    /* Variáveis de design em dark mode obsidiana */
-    :root {
-      --bg: #07090b;
-      --card: #12161c;
-      --card-hover: #192029;
-      --line: rgba(255, 255, 255, 0.12);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --emerald: #10b981;
-      --emerald-bright: #34d399;
-      --gold: #f5d07a;
-      --gold-line: rgba(245, 208, 122, 0.35);
-      --radius: 18px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      background-image:
-        radial-gradient(circle at 12% 0%, rgba(16, 185, 129, 0.12), transparent 40%),
-        radial-gradient(circle at 88% 12%, rgba(245, 208, 122, 0.08), transparent 36%);
-      color: var(--text);
-      min-height: 100vh;
-      padding-bottom: 120px;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* 1) Faixa superior */
-    .topbar {
-      background: #0c2219;
-      border-bottom: 1px solid rgba(245, 208, 122, 0.25);
-      color: var(--gold);
-      text-align: center;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 9px 14px;
-    }
-
-    /* 2) Cabeçalho fixo */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: rgba(7, 9, 11, 0.94);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .header-box {
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: var(--text);
-    }
-
-    .brand-icon {
-      width: 46px;
-      height: 46px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, var(--emerald-bright), #059669);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 22px;
-      flex-shrink: 0;
-      box-shadow: 0 8px 22px rgba(16, 185, 129, 0.25);
-    }
-
-    .brand-name {
-      font-size: 1.18rem;
-      font-weight: 900;
-      text-transform: uppercase;
-      color: var(--gold);
-      display: block;
-      line-height: 1.15;
-    }
-
-    .brand-sub {
-      display: block;
-      font-size: 0.72rem;
-      color: var(--muted);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-top: 2px;
-      font-weight: 600;
-    }
-
-    .brand-tagline {
-      display: block;
-      margin-top: 4px;
-      font-size: 0.76rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--emerald-bright);
-    }
-
-    /* Logotipo Vistoria Cautelar BR */
-    .v-cautelar-badge {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(245, 208, 122, 0.07);
-      border: 1px solid rgba(245, 208, 122, 0.25);
-      border-radius: 12px;
-      padding: 6px 12px;
-      text-decoration: none;
-    }
-
-    .v-cautelar-logo {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 28px;
-      height: 28px;
-    }
-
-    .v-cautelar-logo svg {
-      width: 100%;
-      height: 100%;
-    }
-
-    .v-cautelar-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.1;
-    }
-
-    .v-cautelar-text span {
-      font-size: 0.62rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--gold);
-    }
-
-    .v-cautelar-text strong {
-      font-size: 0.78rem;
-      font-weight: 900;
-      color: #ffffff;
-      letter-spacing: 0.02em;
-    }
-
-    .online-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 6px 13px;
-      border-radius: 999px;
-      background: rgba(16, 185, 129, 0.16);
-      border: 1px solid rgba(16, 185, 129, 0.35);
-      color: var(--emerald-bright);
-      font-size: 0.78rem;
-      font-weight: 700;
-      flex-shrink: 0;
-    }
-
-    .online-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--emerald-bright);
-      box-shadow: 0 0 8px var(--emerald-bright);
-    }
-
-    /* 3) Faixa banner em destaque */
-    .banner {
-      background: linear-gradient(135deg, #06251a 0%, #0d3a29 50%, #06251a 100%);
-      border-top: 1px solid var(--gold-line);
-      border-bottom: 1px solid var(--gold-line);
-      padding: 16px 20px;
-      text-align: center;
-    }
-
-    .banner p {
-      max-width: 1000px;
-      margin: 0 auto;
-      color: var(--gold);
-      font-weight: 900;
-      text-transform: uppercase;
-      line-height: 1.25;
-      font-size: clamp(1.05rem, 2.7vw, 1.65rem);
-      letter-spacing: 0.02em;
-    }
-
-    /* Conteúdo principal */
-    .wrap {
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 28px 20px;
-    }
-
-    .catalog-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-
-    .catalog-head h2 {
-      font-size: 0.88rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--gold);
-    }
-
-    .catalog-head span {
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    /* 4) Grade responsiva dos 10 produtos */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 18px;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-2px);
-      background: var(--card-hover);
-      border-color: var(--gold-line);
-    }
-
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 16px;
-    }
-
-    .emoji-box {
-      width: 58px;
-      height: 58px;
-      border-radius: 16px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 30px;
-    }
-
-    .tag {
-      font-size: 0.72rem;
-      font-weight: 800;
-      color: var(--gold);
-      background: rgba(245, 208, 122, 0.12);
-      border: 1px solid rgba(245, 208, 122, 0.28);
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-
-    .title {
-      font-size: 1.24rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-
-    .price {
-      font-size: 1.4rem;
-      font-weight: 900;
-      color: var(--emerald-bright);
-      margin-bottom: 18px;
-    }
-
-    .price small {
-      font-size: 0.85rem;
-      font-weight: 500;
-      color: var(--muted);
-    }
-
-    .btn-add {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 12px;
-      border: 1px solid rgba(16, 185, 129, 0.45);
-      background: rgba(16, 185, 129, 0.18);
-      color: var(--emerald-bright);
-      font-weight: 800;
-      font-size: 0.92rem;
-      cursor: pointer;
-      transition: all 0.16s ease;
-    }
-
-    .btn-add:hover {
-      background: var(--emerald);
-      color: #032116;
-    }
-
-    .stepper {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(16, 185, 129, 0.35);
-      border-radius: 12px;
-      padding: 4px;
-    }
-
-    .step-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: 9px;
-      border: none;
-      background: rgba(255, 255, 255, 0.12);
-      color: var(--text);
-      font-size: 1.2rem;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    .step-btn.inc {
-      background: var(--emerald);
-      color: #032116;
-    }
-
-    .step-num {
-      font-weight: 800;
-      font-size: 1.05rem;
-      min-width: 30px;
-      text-align: center;
-    }
-
-    /* Rodapé institucional (Dados da Empresa / CNPJ) */
-    .site-footer {
-      max-width: 1040px;
-      margin: 36px auto 0;
-      padding: 28px 20px 10px;
-      border-top: 1px solid var(--line);
-    }
-
-    .footer-card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 24px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-      font-size: 0.86rem;
-      color: var(--muted);
-      line-height: 1.6;
-    }
-
-    .footer-col h4 {
-      color: var(--gold);
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 8px;
-    }
-
-    .footer-col strong {
-      color: var(--text);
-    }
-
-    .footer-col a {
-      color: var(--emerald-bright);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .footer-col a:hover {
-      text-decoration: underline;
-    }
-
-    .footer-logo-box {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    /* 5) Barra inferior flutuante */
-    .cart-dock {
-      position: fixed;
-      bottom: 18px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: calc(100% - 32px);
-      max-width: 680px;
-      background: #10141a;
-      border: 1px solid var(--gold-line);
-      border-radius: 18px;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
-      z-index: 999;
-    }
-
-    .cart-dock.hidden {
-      display: none !important;
-    }
-
-    .cart-info small {
-      display: block;
-      color: var(--muted);
-      font-size: 0.78rem;
-    }
-
-    .cart-info strong {
-      font-size: 1.22rem;
-      color: var(--emerald-bright);
-      font-weight: 900;
-    }
-
-    .btn-checkout {
-      background: linear-gradient(135deg, var(--emerald-bright), #059669);
-      color: #032116;
-      border: none;
-      border-radius: 12px;
-      padding: 12px 22px;
-      font-weight: 900;
-      font-size: 0.94rem;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    /* Modal de checkout */
-    .backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.85);
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-      z-index: 1000;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-
-    .backdrop.open {
-      display: flex !important;
-    }
-
-    .sheet {
-      width: 100%;
-      max-width: 490px;
-      max-height: 92vh;
-      overflow-y: auto;
-      background: #10141a;
-      border: 1px solid var(--gold-line);
-      border-radius: 20px;
-      padding: 24px;
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.85);
-    }
-
-    .sheet-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 18px;
-    }
-
-    .sheet-head h3 {
-      font-size: 1.22rem;
-      font-weight: 900;
-      color: var(--gold);
-    }
-
-    .btn-close {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid var(--line);
-      color: var(--text);
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      font-size: 1.1rem;
-      cursor: pointer;
-    }
-
-    .summary-box {
-      background: rgba(0, 0, 0, 0.35);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 14px;
-      margin-bottom: 18px;
-    }
-
-    .summary-row {
-      display: flex;
-      justify-content: space-between;
-      padding: 8px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-      font-size: 0.94rem;
-    }
-
-    .summary-row:last-child {
-      border-bottom: none;
-    }
-
-    .summary-total {
-      display: flex;
-      justify-content: space-between;
-      margin-top: 10px;
-      padding-top: 10px;
-      border-top: 1px solid var(--line);
-      font-weight: 900;
-      font-size: 1.14rem;
-    }
-
-    .summary-total span:last-child {
-      color: var(--emerald-bright);
-    }
-
-    .field {
-      margin-bottom: 14px;
-    }
-
-    .field.hidden {
-      display: none !important;
-    }
-
-    .field label {
-      display: block;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-
-    .field input,
-    .field select,
-    .field textarea {
-      width: 100%;
-      padding: 11px 13px;
-      border-radius: 11px;
-      border: 1px solid var(--line);
-      background: #07090b;
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.92rem;
-      outline: none;
-    }
-
-    .field input:focus,
-    .field select:focus,
-    .field textarea:focus {
-      border-color: var(--emerald);
-    }
-
-    .sheet-actions {
-      display: grid;
-      grid-template-columns: 1fr 1.4fr;
-      gap: 10px;
-      margin-top: 8px;
-    }
-
-    .btn-copy {
-      padding: 13px;
-      border-radius: 13px;
-      border: 1px solid var(--gold-line);
-      background: rgba(245, 208, 122, 0.12);
-      color: var(--gold);
-      font-weight: 800;
-      font-size: 0.9rem;
-      cursor: pointer;
-    }
-
-    .btn-wa {
-      padding: 13px;
-      border-radius: 13px;
-      background: #25d366;
-      color: #032116;
-      font-weight: 900;
-      font-size: 0.94rem;
-      border: none;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .wa-manual {
-      display: none;
-      margin-top: 12px;
-      padding: 10px 12px;
-      border-radius: 11px;
-      border: 1px solid var(--gold-line);
-      background: rgba(245, 208, 122, 0.08);
-      text-align: center;
-      color: var(--emerald-bright);
-      font-size: 0.86rem;
-      font-weight: 700;
-      text-decoration: underline;
-    }
-
-    .wa-manual.visible {
-      display: block !important;
-    }
-
-    .feedback {
-      margin-top: 10px;
-      font-size: 0.84rem;
-      color: var(--emerald-bright);
-      min-height: 18px;
-      text-align: center;
-      font-weight: 600;
-    }
-
-    @media (max-width: 680px) {
-      .header-box {
-        flex-wrap: wrap;
-        justify-content: space-between;
-      }
-      .v-cautelar-badge {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-        margin-top: 4px;
-      }
-    }
-
-    @media (max-width: 540px) {
-      .grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 12px;
-      }
-
-      .card {
-        padding: 14px;
-      }
-
-      .emoji-box {
-        width: 48px;
-        height: 48px;
-        font-size: 25px;
-      }
-
-      .title {
-        font-size: 1.05rem;
-      }
-
-      .price {
-        font-size: 1.18rem;
-      }
-
-      .sheet-actions {
-        grid-template-columns: 1fr;
-      }
-    }
+    section[id] { scroll-margin-top: 96px; }
   </style>
 </head>
-<body>
-  <!-- 1) Faixa superior -->
-  <div class="topbar">Entrega rápida • Entregamos em toda a região • Pediu, chegou</div>
+<body class="bg-dark-950 text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white">
 
-  <!-- 2) Cabeçalho fixo -->
-  <header class="site-header">
-    <div class="header-box">
-      <a href="#" class="brand">
-        <div class="brand-icon">⚡</div>
-        <div>
-          <span class="brand-name">CREMAS DELIVERY</span>
-          <span class="brand-sub">CATÁLOGO OFICIAL</span>
-          <span class="brand-tagline">DOCE , DOCE QUE PARECE QUE TEM MEL</span>
+  <!-- AVISO INSTITUCIONAL -->
+  <div class="bg-dark-900 border-b border-slate-800 text-xs py-2 px-4 text-slate-400">
+    <div class="max-w-7xl mx-auto text-center md:text-left">
+      <div>
+        <span class="font-semibold text-brand-400">Aviso Institucional:</span> Portal de propriedade de <strong>Gecore Comercial Distribuidora LTDA (CNPJ 27.238.815/0001-60)</strong>, de finalidade exclusivamente <strong>editorial, informativa e educativa</strong> sobre documentação automotiva, transferência de propriedade, CRLV-e, manutenção mecânica preventiva e segurança viária. Não emitimos guias de IPVA/licenciamento, não somos despachantes e não temos vínculo com o DETRAN ou órgãos governamentais.
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-dark-950/90 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-10 h-10 rounded-xl bg-brand-600/20 border border-brand-500/40 flex items-center justify-center text-brand-400 shadow-lg shadow-brand-600/10">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block text-sm sm:text-base font-extrabold text-white tracking-tight group-hover:text-brand-400 transition-colors">Vistoria Cautelar BR</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-wider text-slate-400">Orientação Veicular</span>
         </div>
       </a>
 
-      <!-- Logotipo Vistoria Cautelar BR -->
-      <div class="v-cautelar-badge">
-        <div class="v-cautelar-logo">
-          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M50 12 L85 24 V52 C85 71 70 85 50 90 C30 85 15 71 15 52 V24 L50 12 Z" stroke="#f5d07a" stroke-width="5" fill="#0d2219" />
-            <path d="M28 42 H46 L50 35 L54 42 H72 L76 56 H24 L28 42 Z" fill="#34d399" />
-            <circle cx="34" cy="56" r="6" fill="#f5d07a" />
-            <circle cx="66" cy="56" r="6" fill="#f5d07a" />
-            <circle cx="50" cy="50" r="16" stroke="#f5d07a" stroke-width="4.5" fill="none" />
-            <path d="M54 53 L62 61" stroke="#f5d07a" stroke-width="4.5" stroke-linecap="round" />
-            <path d="M44 48 L48 52 L56 44" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </div>
-        <div class="v-cautelar-text">
-          <span>CREDENCIADO</span>
-          <strong>VISTORIA CAUTELAR BR</strong>
-        </div>
-      </div>
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#sobre" class="hover:text-brand-400 transition-colors">Sobre o Portal</a>
+        <a href="#pilares" class="hover:text-brand-400 transition-colors">Documentação &amp; Normas</a>
+        <a href="#simulador" class="hover:text-brand-400 transition-colors">Simulador</a>
+        <a href="#scanner" class="hover:text-brand-400 transition-colors">Checklist</a>
+        <a href="#artigos" class="hover:text-brand-400 transition-colors">Guia Editorial</a>
+      </nav>
 
-      <div class="online-badge">
-        <span class="online-dot"></span>
-        Online
+      <div class="hidden sm:flex items-center gap-2 ml-auto">
+        <a href="#simulador" class="bg-brand-600 hover:bg-brand-700 text-white px-4 py-2.5 rounded-xl text-xs font-semibold shadow-lg shadow-brand-600/20 transition-all">
+          Abrir Simulador
+        </a>
       </div>
-    </div>
-
-    <!-- 3) Faixa banner em destaque -->
-    <div class="banner">
-      <p>o carro da droga esta passando na sua rua façam seus pedidos</p>
     </div>
   </header>
 
-  <main class="wrap">
-    <div class="catalog-head">
-      <h2>Produtos disponíveis</h2>
-      <span>10 itens • Finalize no WhatsApp</span>
+  <!-- HERO SECTION -->
+  <section class="relative pt-20 pb-28 overflow-hidden bg-gradient-to-b from-dark-900 to-dark-950 border-b border-slate-800">
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:16px_16px]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-400 text-xs font-semibold">
+            <span>🚗 Portal Editorial de Orientação Veicular &amp; Segurança Mecânica 2026</span>
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight">
+            A engenharia da <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-cyan-200">regularização e manutenção veicular</span> explicada.
+          </h1>
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+            Guia informativo sobre documentação automotiva (CRLV-e e ATPV-e), vistoria cautelar, transferência de propriedade, ferramentas de oficina e segurança viária no Brasil.
+          </p>
+
+          <div class="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-2">
+            <span class="text-xs font-bold text-brand-400 uppercase tracking-wider">Objetivo do Portal</span>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Difundir, de forma gratuita, conhecimentos sobre documentação veicular, prazos legais de transferência, vistorias e boas práticas de manutenção preventiva, promovendo a educação no trânsito e a segurança nas estradas conforme o Código de Trânsito Brasileiro.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="#pilares" class="bg-brand-600 hover:bg-brand-700 text-white font-semibold px-6 py-3.5 rounded-xl shadow-lg shadow-brand-600/20 transition-all text-sm">
+              Explorar Guias Veiculares
+            </a>
+            <a href="#simulador" class="bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold px-6 py-3.5 rounded-xl transition-all text-sm">
+              Simulador de Prazos &amp; Taxas
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800">
+            <div>
+              <div class="text-2xl font-extrabold text-white">30 Dias</div>
+              <div class="text-xs text-slate-400">Prazo Transferência</div>
+            </div>
+            <div>
+              <div class="text-2xl font-extrabold text-white">ATPV-e</div>
+              <div class="text-xs text-slate-400">Registro Digital</div>
+            </div>
+            <div>
+              <div class="text-2xl font-extrabold text-white">100%</div>
+              <div class="text-xs text-slate-400">Guia Informativo</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden border border-slate-700 shadow-2xl bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80" alt="Inspeção Técnica e Manutenção Veicular" class="w-full h-80 object-cover opacity-80" onerror="this.src='https://placehold.co/900x320/0f172a/60a5fa?text=Inspecao+Veicular'">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 space-y-2">
+              <span class="px-2.5 py-1 rounded-md bg-brand-500 text-dark-950 font-bold text-xs uppercase">Conformidade &amp; Segurança</span>
+              <h3 class="text-xl font-bold text-white">Vistoria Cautelar &amp; Regularização</h3>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <!-- 4) Grade responsiva com os 10 produtos escritos direto no HTML -->
-    <section class="grid" id="catalogGrid">
-      <article class="card" data-id="1">
-        <div>
-          <div class="card-top"><div class="emoji-box">🍇</div><span class="tag">#01</span></div>
-          <h3 class="title">Dry</h3>
-          <div class="price">R$ 60,00 <small>/ unid.</small></div>
+  <!-- SOBRE O PORTAL -->
+  <section id="sobre" class="py-20 bg-dark-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8 sm:p-12 shadow-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="text-xs font-bold text-brand-400 uppercase tracking-widest">Sobre o Portal</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white">O que é este portal?</h2>
+            <div class="space-y-3 text-slate-300 text-sm leading-relaxed">
+              <p>
+                Esta é uma publicação digital de finalidade exclusivamente <strong>editorial, informativa e educativa</strong>, de propriedade de <strong>Gecore Comercial Distribuidora LTDA (CNPJ 27.238.815/0001-60)</strong>, dedicada a orientar motoristas, compradores e vendedores de veículos sobre documentação automotiva, transferência de propriedade, vistorias, prazos legais e regularização junto aos órgãos de trânsito.
+              </p>
+              <p>
+                O conteúdo aborda as exigências do <strong>Código de Trânsito Brasileiro (CTB)</strong>, as normas do CONTRAN e as boas práticas de manutenção preventiva, sempre com linguagem acessível e publicação gratuita, contribuindo para a segurança viária e para a prevenção de fraudes na compra e venda de veículos usados.
+              </p>
+              <p>
+                <strong>Esclarecimento Institucional:</strong> O portal atua estritamente como veículo <strong>editorial, educativo e informativo</strong>, visando promover a educação no trânsito, a manutenção automotiva preventiva e a conformidade documental. Não realizamos serviços de despachante, não emitimos boletos de tributos veiculares e não possuímos vínculo com órgãos públicos.
+              </p>
+            </div>
+          </div>
+          <div class="lg:col-span-5 bg-dark-950 border border-slate-800 rounded-2xl p-6 space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-400 font-bold">🛠️</div>
+              <div>
+                <strong>Proprietário &amp; Contato</strong>
+                <span class="block text-xs text-slate-400">Gecore Comercial Distribuidora LTDA</span>
+              </div>
+            </div>
+            <ul class="space-y-2 text-xs text-slate-300">
+              <li>✔ CNPJ: 27.238.815/0001-60 (Vitória – ES)</li>
+              <li>✔ Endereço: Av. Leitão da Silva, 1880, Santa Lúcia, CEP 29056-188</li>
+              <li>✔ E-mail: adm@gecore.com.br</li>
+              <li>✔ Telefones: (27) 3334-9777 | (27) 3334-9790</li>
+            </ul>
+          </div>
         </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(1, 1)">+ Adicionar</button></div>
-      </article>
-
-      <article class="card" data-id="2">
-        <div>
-          <div class="card-top"><div class="emoji-box">🧊</div><span class="tag">#02</span></div>
-          <h3 class="title">Ice</h3>
-          <div class="price">R$ 120,00 <small>/ unid.</small></div>
-        </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(2, 1)">+ Adicionar</button></div>
-      </article>
-
-      <article class="card" data-id="3">
-        <div>
-          <div class="card-top"><div class="emoji-box">⚡</div><span class="tag">#03</span></div>
-          <h3 class="title">Lança</h3>
-          <div class="price">R$ 120,00 <small>/ unid.</small></div>
-        </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(3, 1)">+ Adicionar</button></div>
-      </article>
-
-      <article class="card" data-id="4">
-        <div>
-          <div class="card-top"><div class="emoji-box">❄️</div><span class="tag">#04</span></div>
-          <h3 class="title">Farinha</h3>
-          <div class="price">R$ 50,00 <small>/ unid.</small></div>
-        </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(4, 1)">+ Adicionar</button></div>
-      </article>
-
-      <article class="card" data-id="5">
-        <div>
-          <div class="card-top"><div class="emoji-box">🌱</div><span class="tag">#05</span></div>
-          <h3 class="title">Skunk</h3>
-          <div class="price">R$ 30,00 <small>/ unid.</small></div>
-        </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(5, 1)">+ Adicionar</button></div>
-      </article>
-
-      <article class="card" data-id="6">
-        <div>
-          <div class="card-top"><div class="emoji-box">🤎</div><span class="tag">#06</span></div>
-          <h3 class="title">Haxixe</h3>
-          <div class="price">R$ 90,00 <small>/ unid.</small></div>
-        </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(6, 1)">+ Adicionar</button></div>
-      </article>
-
-      <article class="card" data-id="7">
-        <div>
-          <div class="card-top"><div class="emoji-box">🍬</div><span class="tag">#07</span></div>
-          <h3 class="title">Bala</h3>
-          <div class="price">R$ 30,00 <small>/ unid.</small></div>
-        </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(7, 1)">+ Adicionar</button></div>
-      </article>
-
-      <article class="card" data-id="8">
-        <div>
-          <div class="card-top"><div class="emoji-box">💎</div><span class="tag">#08</span></div>
-          <h3 class="title">MD</h3>
-          <div class="price">R$ 120,00 <small>/ unid.</small></div>
-        </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(8, 1)">+ Adicionar</button></div>
-      </article>
-
-      <article class="card" data-id="9">
-        <div>
-          <div class="card-top"><div class="emoji-box">🌸</div><span class="tag">#09</span></div>
-          <h3 class="title">Purple Haze</h3>
-          <div class="price">R$ 30,00 <small>/ unid.</small></div>
-        </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(9, 1)">+ Adicionar</button></div>
-      </article>
-
-      <article class="card" data-id="10">
-        <div>
-          <div class="card-top"><div class="emoji-box">🍀</div><span class="tag">#10</span></div>
-          <h3 class="title">Flor Wolf</h3>
-          <div class="price">R$ 20,00 <small>/ unid.</small></div>
-        </div>
-        <div class="slot"><button class="btn-add" type="button" onclick="changeQty(10, 1)">+ Adicionar</button></div>
-      </article>
-    </section>
-  </main>
-
-  <!-- Rodapé com dados do CNPJ e Logotipo -->
-  <footer class="site-footer">
-    <div class="footer-card">
-      <div class="footer-col">
-        <div class="footer-logo-box">
-          <svg width="24" height="24" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M50 12 L85 24 V52 C85 71 70 85 50 90 C30 85 15 71 15 52 V24 L50 12 Z" stroke="#f5d07a" stroke-width="5" fill="#0d2219" />
-            <path d="M28 42 H46 L50 35 L54 42 H72 L76 56 H24 L28 42 Z" fill="#34d399" />
-            <circle cx="34" cy="56" r="6" fill="#f5d07a" />
-            <circle cx="66" cy="56" r="6" fill="#f5d07a" />
-            <circle cx="50" cy="50" r="16" stroke="#f5d07a" stroke-width="4.5" fill="none" />
-            <path d="M54 53 L62 61" stroke="#f5d07a" stroke-width="4.5" stroke-linecap="round" />
-            <path d="M44 48 L48 52 L56 44" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-          <h4 style="margin: 0;">Vistoria Cautelar BR</h4>
-        </div>
-        <p><strong>Gecore Comercial Distribuidora LTDA</strong></p>
-        <p>CNPJ: <strong>27.238.815/0001-60</strong></p>
       </div>
+    </div>
+  </section>
 
-      <div class="footer-col">
-        <h4>Contatos</h4>
-        <p>E-mail: <a href="mailto:adm@gecore.com.br">adm@gecore.com.br</a></p>
-        <p>Telefone: <a href="tel:+552733349777">(27) 3334-9777</a></p>
-        <p>Telefone: <a href="tel:+552733349790">(27) 3334-9790</a></p>
+  <!-- PILARES DA REGULARIZAÇÃO -->
+  <section id="pilares" class="py-20 bg-dark-900 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+        <span class="text-xs font-bold text-brand-400 uppercase tracking-widest">Guias Fundamentais</span>
+        <h2 class="text-3xl font-extrabold text-white">Pilares da Regularização &amp; Manutenção Automotiva</h2>
+        <p class="text-slate-400 text-sm">Conheça os procedimentos essenciais do Código de Trânsito Brasileiro (CTB) e das normas técnicas de inspeção veicular.</p>
       </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-2xl">📄</div>
+            <h3 class="text-lg font-bold text-white">ATPV-e &amp; Transferência de Propriedade</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Autorização para Transferência de Propriedade de Veículo em meio digital, comunicado de venda e o prazo legal de 30 dias previsto no Art. 123 do CTB.</p>
+          </div>
+          <div class="pt-4 mt-6 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+            <span>Documentação Digital</span><span class="text-brand-400 font-semibold">Art. 123 CTB</span>
+          </div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-2xl">🔍</div>
+            <h3 class="text-lg font-bold text-white">Vistoria ECV &amp; Laudo Cautelar</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Conferência da numeração de chassi, motor, vidros, etiquetas ETA e histórico de sinistros ou leilões antes de concluir a compra de um veículo usado.</p>
+          </div>
+          <div class="pt-4 mt-6 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+            <span>Inspeção Técnica</span><span class="text-brand-400 font-semibold">Res. CONTRAN</span>
+          </div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-2xl">🛡️</div>
+            <h3 class="text-lg font-bold text-white">Gravames, Restrições &amp; RENAJUD</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Como funciona a baixa automática de alienação fiduciária junto ao SNG após a quitação do financiamento e o desbloqueio de restrições administrativas.</p>
+          </div>
+          <div class="pt-4 mt-6 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+            <span>Situação Cadastral</span><span class="text-brand-400 font-semibold">Base RENAVAM</span>
+          </div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-2xl">🪪</div>
+            <h3 class="text-lg font-bold text-white">CRLV-e &amp; Licenciamento Anual</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Requisitos para expedição do Certificado de Registro e Licenciamento de Veículo em meio eletrônico: quitação de tributos, encargos e recalls pendentes.</p>
+          </div>
+          <div class="pt-4 mt-6 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+            <span>Porte Obrigatório</span><span class="text-brand-400 font-semibold">Art. 130 CTB</span>
+          </div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-2xl">🔧</div>
+            <h3 class="text-lg font-bold text-white">Manutenção Preventiva &amp; Torque</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Importância do aperto correto de rodas, suspensão, sistema de freios, fluídos e iluminação para evitar falhas mecânicas e retenção em fiscalização.</p>
+          </div>
+          <div class="pt-4 mt-6 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+            <span>Segurança Mecânica</span><span class="text-brand-400 font-semibold">Art. 230 CTB</span>
+          </div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-2xl">🚘</div>
+            <h3 class="text-lg font-bold text-white">Placas Mercosul &amp; Alterações</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Regras de estampagem da Placa de Identificação Veicular (PIV), segunda via por dano e autorização prévia para modificações estruturais ou de iluminação.</p>
+          </div>
+          <div class="pt-4 mt-6 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+            <span>Identificação PIV</span><span class="text-brand-400 font-semibold">Res. 969/22</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-      <div class="footer-col">
-        <h4>Localização</h4>
-        <p>Avenida Leitão da Silva, 1880</p>
-        <p>Bairro: Santa Lúcia</p>
-        <p>Vitória - ES • CEP: 29056-188</p>
+  <!-- SIMULADOR INTERATIVO -->
+  <section id="simulador" class="py-20 bg-dark-950 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8 sm:p-12 shadow-2xl">
+        <div class="max-w-3xl mx-auto text-center mb-10 space-y-3">
+          <span class="text-xs font-bold text-brand-400 uppercase tracking-widest">Ferramenta Educativa</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Simulador de Prazo de Transferência &amp; Vistoria</h2>
+          <p class="text-slate-400 text-sm">Ajuste os parâmetros abaixo para simular a situação legal da transferência de propriedade conforme o Art. 233 do Código de Trânsito Brasileiro.</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div class="space-y-6 bg-dark-950 p-6 rounded-2xl border border-slate-800">
+            <div class="space-y-2">
+              <div class="flex justify-between text-xs font-semibold">
+                <span class="text-slate-300">Dias decorridos após assinatura da ATPV-e</span>
+                <span id="diasVal" class="text-brand-400 font-bold">12 dias</span>
+              </div>
+              <input type="range" id="diasInput" min="1" max="60" value="12" class="w-full accent-brand-500 bg-slate-800 rounded-lg cursor-pointer" oninput="updateSimulation()">
+              <span class="text-[11px] text-slate-500">Prazo legal sem multa de averbação: até 30 dias corridos</span>
+            </div>
+            <div class="space-y-2">
+              <div class="flex justify-between text-xs font-semibold">
+                <span class="text-slate-300">Sulco dos Pneus (TWI - mm)</span>
+                <span id="twiVal" class="text-brand-400 font-bold">3.2 mm</span>
+              </div>
+              <input type="range" id="twiInput" min="1.0" max="6.0" step="0.1" value="3.2" class="w-full accent-brand-500 bg-slate-800 rounded-lg cursor-pointer" oninput="updateSimulation()">
+              <span class="text-[11px] text-slate-500">Mínimo exigido em vistoria (Res. CONTRAN 913): 1,6 mm</span>
+            </div>
+            <div class="space-y-2">
+              <div class="flex justify-between text-xs font-semibold">
+                <span class="text-slate-300">Recall Pendente no RENAVAM (meses)</span>
+                <span id="recallVal" class="text-brand-400 font-bold">0 meses</span>
+              </div>
+              <input type="range" id="recallInput" min="0" max="24" value="0" class="w-full accent-brand-500 bg-slate-800 rounded-lg cursor-pointer" oninput="updateSimulation()">
+              <span class="text-[11px] text-slate-500">Recall não atendido há mais de 12 meses bloqueia o licenciamento</span>
+            </div>
+          </div>
+          <div class="bg-dark-950 p-6 rounded-2xl border border-slate-800 space-y-6">
+            <div>
+              <span class="text-xs font-bold text-slate-400 uppercase">Resultado da Simulação Educativa</span>
+              <h3 id="simResultTitle" class="text-xl font-extrabold text-cyan-400 mt-1">Apto para Transferência Regular</h3>
+            </div>
+            <div class="space-y-2 text-xs text-slate-300 border-t border-b border-slate-800 py-4">
+              <p>• Prazo ATPV-e: <span id="resPrazo" class="font-semibold text-white">Dentro dos 30 dias (Sem infração Art. 233)</span></p>
+              <p>• Pneus (TWI): <span id="resTwi" class="font-semibold text-white">Aprovado em Vistoria (3.2 mm)</span></p>
+              <p>• Campanhas Recall: <span id="resRecall" class="font-semibold text-white">Nenhuma pendência bloqueadora</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKLIST PRÉ-COMPRA -->
+  <section id="scanner" class="py-20 bg-dark-900 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+        <span class="text-xs font-bold text-brand-400 uppercase tracking-widest">Verificação Prática</span>
+        <h2 class="text-3xl font-extrabold text-white">Checklist de Inspeção Pré-Compra &amp; Segurança Viária</h2>
+        <p class="text-slate-400 text-sm">Marque os pontos de atenção identificados no veículo antes de fechar negócio ou iniciar viagem rodoviária.</p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-1 bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <div class="flex justify-between items-center">
+            <span class="text-xs font-bold text-slate-400">Índice de Atenção / Risco</span>
+            <span id="riskScore" class="text-lg font-extrabold text-brand-400">0%</span>
+          </div>
+          <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+            <div id="riskBar" class="bg-brand-500 h-full w-0 transition-all duration-300"></div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">Marque abaixo as ocorrências notadas na inspeção visual, documental ou mecânica do seminovo.</p>
+        </div>
+        <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="flex items-start gap-3 bg-slate-900 border border-slate-800 p-4 rounded-xl cursor-pointer hover:border-slate-700 transition-all">
+            <input type="checkbox" class="check-item mt-1 accent-brand-500" value="25" onchange="updateChecklist()">
+            <span class="text-xs text-slate-300">Divergência ou rasura na numeração de chassi / motor visível.</span>
+          </label>
+          <label class="flex items-start gap-3 bg-slate-900 border border-slate-800 p-4 rounded-xl cursor-pointer hover:border-slate-700 transition-all">
+            <input type="checkbox" class="check-item mt-1 accent-brand-500" value="25" onchange="updateChecklist()">
+            <span class="text-xs text-slate-300">Sinais de batida estrutural, longarinas desalinhadas ou solda atípica.</span>
+          </label>
+          <label class="flex items-start gap-3 bg-slate-900 border border-slate-800 p-4 rounded-xl cursor-pointer hover:border-slate-700 transition-all">
+            <input type="checkbox" class="check-item mt-1 accent-brand-500" value="25" onchange="updateChecklist()">
+            <span class="text-xs text-slate-300">Multas vencidas, IPVA em atraso ou restrição judicial (RENAJUD).</span>
+          </label>
+          <label class="flex items-start gap-3 bg-slate-900 border border-slate-800 p-4 rounded-xl cursor-pointer hover:border-slate-700 transition-all">
+            <input type="checkbox" class="check-item mt-1 accent-brand-500" value="25" onchange="updateChecklist()">
+            <span class="text-xs text-slate-300">Desgaste irregular de pneus (TWI inferior a 1.6mm) ou folga excessiva na direção.</span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÚLTIMAS PUBLICAÇÕES -->
+  <section id="artigos" class="py-20 bg-dark-950 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="text-xs font-bold text-brand-400 uppercase tracking-widest">Leituras Recomendadas</span>
+        <h2 class="text-3xl font-extrabold text-white mt-1">Últimas Publicações do Portal</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80" alt="Artigo" class="w-full h-48 object-cover opacity-80" onerror="this.src='https://placehold.co/800x192/0f172a/60a5fa?text=Documentacao'">
+            <div class="p-6 space-y-2">
+              <span class="text-[10px] font-bold text-brand-400 uppercase">Documentação</span>
+              <h3 class="text-base font-bold text-white">Como Funciona o Comunicado de Venda Digital?</h3>
+              <p class="text-xs text-slate-400">Entenda por que o antigo proprietário deve registrar a venda imediatamente para evitar pontos na CNH e cobranças futuras.</p>
+            </div>
+          </div>
+        </article>
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=800&q=80" alt="Artigo" class="w-full h-48 object-cover opacity-80" onerror="this.src='https://placehold.co/800x192/0f172a/60a5fa?text=Manutencao'">
+            <div class="p-6 space-y-2">
+              <span class="text-[10px] font-bold text-brand-400 uppercase">Manutenção Preventiva</span>
+              <h3 class="text-base font-bold text-white">Kit de Ferramentas Essencial no Porta-Malas</h3>
+              <p class="text-xs text-slate-400">Chave de roda em cruz, torquímetro, lanterna e itens obrigatórios pelo CONTRAN para emergências na rodovia.</p>
+            </div>
+          </div>
+        </article>
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="Artigo" class="w-full h-48 object-cover opacity-80" onerror="this.src='https://placehold.co/800x192/0f172a/60a5fa?text=Vistoria'">
+            <div class="p-6 space-y-2">
+              <span class="text-[10px] font-bold text-brand-400 uppercase">Vistoria &amp; Segurança</span>
+              <h3 class="text-base font-bold text-white">Diferença entre Vistoria de Transferência e Cautelar</h3>
+              <p class="text-xs text-slate-400">Saiba o que cada inspeção avalia na estrutura do veículo, longarinas, vidros e histórico junto às bases nacionais.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark-900 border-t border-slate-800 py-12 text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="space-y-2 text-center md:text-left">
+        <div class="inline-flex items-center gap-2 text-white font-bold text-sm">
+          <span>Vistoria Cautelar BR</span>
+        </div>
+        <p class="text-slate-300 font-semibold">Proprietário: Gecore Comercial Distribuidora LTDA — CNPJ 27.238.815/0001-60</p>
+        <p class="text-slate-400">Avenida Leitão da Silva, 1880, Santa Lúcia, Vitória – ES, CEP 29056-188</p>
+        <p class="text-slate-400">E-mail: <a href="mailto:adm@gecore.com.br" class="text-brand-400 hover:underline">adm@gecore.com.br</a> • Tel.: <a href="tel:+552733349777" class="text-brand-400 hover:underline">(27) 3334-9777</a> | <a href="tel:+552733349790" class="text-brand-400 hover:underline">(27) 3334-9790</a></p>
+        <p class="text-slate-500">Portal informativo sobre regularização, segurança e manutenção veicular.</p>
+      </div>
+      <div class="text-center md:text-right space-y-1">
+        <p>© 2026 Gecore Comercial Distribuidora LTDA (CNPJ 27.238.815/0001-60) — Todos os direitos reservados.</p>
+        <p class="text-slate-500">Publicação de caráter editorial, informativo e educativo, sem vínculo com órgãos governamentais.</p>
       </div>
     </div>
   </footer>
 
-  <!-- 5) Barra inferior flutuante -->
-  <div class="cart-dock hidden" id="cartDock">
-    <div class="cart-info">
-      <small id="dockCount">0 itens no carrinho</small>
-      <strong id="dockTotal">R$ 0,00</strong>
-    </div>
-    <button class="btn-checkout" id="btnCheckout" type="button">Finalizar Pedido</button>
-  </div>
-
-  <!-- Modal de checkout -->
-  <div class="backdrop" id="sheetBackdrop" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
-    <div class="sheet">
-      <div class="sheet-head">
-        <h3 id="sheetTitle">Resumo do Pedido</h3>
-        <button class="btn-close" id="btnClose" type="button" aria-label="Fechar">✕</button>
-      </div>
-
-      <div class="summary-box" id="summaryBox"></div>
-
-      <form id="orderForm">
-        <div class="field">
-          <label for="buyerName">Seu nome</label>
-          <input type="text" id="buyerName" placeholder="Ex: João Silva" required />
-        </div>
-
-        <div class="field">
-          <label for="buyerAddress">Endereço / Ponto de referência</label>
-          <input type="text" id="buyerAddress" placeholder="Rua, número, bairro..." required />
-        </div>
-
-        <div class="field">
-          <label for="payMethod">Forma de pagamento</label>
-          <select id="payMethod" required>
-            <option value="Pix">Pix</option>
-            <option value="Dinheiro">Dinheiro</option>
-            <option value="Cartão">Cartão</option>
-          </select>
-        </div>
-
-        <div class="field hidden" id="changeField">
-          <label for="changeAmount">Troco para quanto?</label>
-          <input type="text" id="changeAmount" placeholder="Ex: R$ 200,00" />
-        </div>
-
-        <div class="field">
-          <label for="orderNotes">Observações (opcional)</label>
-          <textarea id="orderNotes" rows="2" placeholder="Detalhes da entrega..."></textarea>
-        </div>
-
-        <div class="sheet-actions">
-          <button class="btn-copy" id="btnCopy" type="button">Copiar Resumo</button>
-          <button class="btn-wa" id="btnWa" type="button">📲 Enviar no WhatsApp</button>
-        </div>
-
-        <a class="wa-manual" id="waManual" href="#" target="_blank" rel="noopener noreferrer">
-          Abrir WhatsApp manualmente (+55 11 91707-6877)
-        </a>
-        <div class="feedback" id="feedback"></div>
-      </form>
-    </div>
-  </div>
-
+  <!-- JAVASCRIPT DE INTERATIVIDADE -->
   <script>
-    // Número oficial atualizado: +55 11 91707-6877
-    const PHONE = "5511917076877";
-
-    // Referência de preços e nomes para cálculo do carrinho
-    const CATALOG = {
-      1: { name: "Dry", price: 60, emoji: "🍇" },
-      2: { name: "Ice", price: 120, emoji: "🧊" },
-      3: { name: "Lança", price: 120, emoji: "⚡" },
-      4: { name: "Farinha", price: 50, emoji: "❄️" },
-      5: { name: "Skunk", price: 30, emoji: "🌱" },
-      6: { name: "Haxixe", price: 90, emoji: "🤎" },
-      7: { name: "Bala", price: 30, emoji: "🍬" },
-      8: { name: "MD", price: 120, emoji: "💎" },
-      9: { name: "Purple Haze", price: 30, emoji: "🌸" },
-      10: { name: "Flor Wolf", price: 20, emoji: "🍀" }
+    window.donoPortalVeicular = {
+      portal: "Vistoria Cautelar BR",
+      proprietario: "Gecore Comercial Distribuidora LTDA",
+      cnpj: "27.238.815/0001-60",
+      email: "adm@gecore.com.br",
+      telefones: ["(27) 3334-9777", "(27) 3334-9790"],
+      endereco: "Avenida Leitão da Silva, 1880, Santa Lúcia, Vitória - ES, CEP 29056-188"
     };
+    window.autorPortalVeicular = window.donoPortalVeicular;
 
-    const bag = {};
+    function updateSimulation() {
+      const dias = document.getElementById('diasInput').value;
+      const twi = document.getElementById('twiInput').value;
+      const recall = document.getElementById('recallInput').value;
 
-    function money(value) {
-      return value.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+      document.getElementById('diasVal').innerText = dias + ' dias';
+      document.getElementById('twiVal').innerText = twi + ' mm';
+      document.getElementById('recallVal').innerText = recall + ' meses';
+
+      let statusTitle = "Apto para Transferência Regular";
+      let statusColor = "text-cyan-400";
+      let prazoText = "Dentro dos 30 dias (Sem infração Art. 233)";
+      let twiText = "Aprovado em Vistoria (" + twi + " mm)";
+      let recallText = "Nenhuma pendência bloqueadora";
+
+      if (parseInt(dias, 10) > 30) {
+        statusTitle = "Atenção: Prazo de Transferência Excedido";
+        statusColor = "text-amber-400";
+        prazoText = "Prazo superior a 30 dias (Sujeito a multa Art. 233 CTB)";
+      }
+
+      if (parseFloat(twi) < 1.6) {
+        statusTitle = "Reprovado em Vistoria (Pneus Abaixo do TWI)";
+        statusColor = "text-rose-400";
+        twiText = "Sulco em " + twi + " mm (Mínimo legal: 1.6 mm)";
+      }
+
+      if (parseInt(recall, 10) > 12) {
+        statusTitle = "Bloqueio Administrativo (Recall Pendente)";
+        statusColor = "text-rose-400";
+        recallText = "Recall pendente há mais de 12 meses (Bloqueia Licenciamento)";
+      }
+
+      const titleEl = document.getElementById('simResultTitle');
+      titleEl.innerText = statusTitle;
+      titleEl.className = "text-xl font-extrabold " + statusColor + " mt-1";
+
+      document.getElementById('resPrazo').innerText = prazoText;
+      document.getElementById('resTwi').innerText = twiText;
+      document.getElementById('resRecall').innerText = recallText;
     }
 
-    // Atualiza o botão do card entre "+ Adicionar" e o controle "− / qtd / +"
-    function paintCard(id) {
-      const card = document.querySelector(`.card[data-id="${id}"]`);
-      if (!card) return;
-      const qty = bag[id] || 0;
-      const slot = card.querySelector(".slot");
-
-      if (qty === 0) {
-        slot.innerHTML = `<button class="btn-add" type="button" onclick="changeQty(${id}, 1)">+ Adicionar</button>`;
-      } else {
-        slot.innerHTML = `
-          <div class="stepper">
-            <button class="step-btn" type="button" onclick="changeQty(${id}, -1)">−</button>
-            <span class="step-num">${qty}</span>
-            <button class="step-btn inc" type="button" onclick="changeQty(${id}, 1)">+</button>
-          </div>
-        `;
-      }
+    function updateChecklist() {
+      const checkboxes = document.querySelectorAll('.check-item');
+      let checkedCount = 0;
+      checkboxes.forEach(cb => {
+        if (cb.checked) checkedCount++;
+      });
+      const risk = checkedCount * 25;
+      document.getElementById('riskScore').innerText = risk + '%';
+      document.getElementById('riskBar').style.width = risk + '%';
     }
-
-    function changeQty(id, delta) {
-      const next = (bag[id] || 0) + delta;
-      if (next <= 0) {
-        delete bag[id];
-      } else {
-        bag[id] = next;
-      }
-      paintCard(id);
-      paintDock();
-    }
-
-    function readBag() {
-      let count = 0;
-      let total = 0;
-      const items = [];
-
-      for (const [id, qty] of Object.entries(bag)) {
-        const item = CATALOG[id];
-        if (!item || qty <= 0) continue;
-        count += qty;
-        const subtotal = qty * item.price;
-        total += subtotal;
-        items.push({ id, ...item, qty, subtotal });
-      }
-
-      return { count, total, items };
-    }
-
-    function paintDock() {
-      const { count, total } = readBag();
-      document.getElementById("dockCount").textContent =
-        count === 1 ? "1 item no carrinho" : `${count} itens no carrinho`;
-      document.getElementById("dockTotal").textContent = money(total);
-      document.getElementById("cartDock").classList.toggle("hidden", count === 0);
-    }
-
-    function composeText() {
-      const { items, total } = readBag();
-      const name = document.getElementById("buyerName").value.trim() || "Não informado";
-      const address = document.getElementById("buyerAddress").value.trim() || "Não informado";
-      const method = document.getElementById("payMethod").value;
-      const change = document.getElementById("changeAmount").value.trim();
-      const notes = document.getElementById("orderNotes").value.trim();
-
-      let text = `*NOVO PEDIDO — CREMAS DELIVERY*\n\n*Itens:*\n`;
-      for (const it of items) {
-        text += `• ${it.emoji} ${it.qty}x ${it.name} — ${money(it.subtotal)}\n`;
-      }
-      text += `\n*Total:* ${money(total)}\n\n*Nome:* ${name}\n*Endereço:* ${address}\n*Pagamento:* ${method}`;
-      if (method === "Dinheiro" && change) {
-        text += ` (Troco para ${change})`;
-      }
-      if (notes) {
-        text += `\n*Observações:* ${notes}`;
-      }
-      return text;
-    }
-
-    function openSheet() {
-      const fb = document.getElementById("feedback");
-      try {
-        const { items, total } = readBag();
-        if (items.length === 0) return;
-
-        document.getElementById("summaryBox").innerHTML =
-          items.map((it) => `
-            <div class="summary-row">
-              <span>${it.emoji} ${it.qty}x ${it.name}</span>
-              <strong>${money(it.subtotal)}</strong>
-            </div>
-          `).join("") +
-          `<div class="summary-total"><span>Total</span><span>${money(total)}</span></div>`;
-
-        fb.textContent = "";
-        document.getElementById("waManual").classList.remove("visible");
-        document.getElementById("sheetBackdrop").classList.add("open");
-      } catch (err) {
-        fb.textContent = "Erro ao abrir checkout: " + err.message;
-      }
-    }
-
-    function closeSheet() {
-      document.getElementById("sheetBackdrop").classList.remove("open");
-    }
-
-    // Copiar resumo com fallback usando document.execCommand('copy')
-    function copySummaryText() {
-      const fb = document.getElementById("feedback");
-      const text = composeText();
-      const textarea = document.createElement("textarea");
-      textarea.value = text;
-      textarea.style.position = "fixed";
-      textarea.style.opacity = "0";
-      document.body.appendChild(textarea);
-      textarea.focus();
-      textarea.select();
-
-      try {
-        const ok = document.execCommand("copy");
-        fb.textContent = ok ? "Resumo copiado!" : "Não foi possível copiar automaticamente.";
-      } catch (err) {
-        fb.textContent = "Não foi possível copiar automaticamente.";
-      }
-      document.body.removeChild(textarea);
-    }
-
-    // Monta o link do WhatsApp e exibe sempre o link manual de contingência
-    function sendOrder() {
-      const name = document.getElementById("buyerName").value.trim();
-      const address = document.getElementById("buyerAddress").value.trim();
-      const { items } = readBag();
-      const fb = document.getElementById("feedback");
-
-      if (items.length === 0) {
-        fb.textContent = "Adicione pelo menos 1 item ao carrinho.";
-        return;
-      }
-      if (!name || !address) {
-        fb.textContent = "Preencha nome e endereço antes de enviar.";
-        return;
-      }
-
-      const url = `https://api.whatsapp.com/send?phone=${PHONE}&text=${encodeURIComponent(composeText())}`;
-      const manual = document.getElementById("waManual");
-      manual.href = url;
-      manual.classList.add("visible");
-      fb.textContent = "Abrindo WhatsApp...";
-
-      try {
-        window.open(url, "_blank", "noopener,noreferrer");
-      } catch (err) {
-        fb.textContent = "Clique no link abaixo para abrir o WhatsApp.";
-      }
-    }
-
-    document.getElementById("btnCheckout").addEventListener("click", openSheet);
-    document.getElementById("btnClose").addEventListener("click", closeSheet);
-    document.getElementById("btnCopy").addEventListener("click", copySummaryText);
-    document.getElementById("btnWa").addEventListener("click", sendOrder);
-
-    document.getElementById("payMethod").addEventListener("change", (e) => {
-      document.getElementById("changeField").classList.toggle("hidden", e.target.value !== "Dinheiro");
-    });
-
-    document.getElementById("sheetBackdrop").addEventListener("click", (e) => {
-      if (e.target.id === "sheetBackdrop") closeSheet();
-    });
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeSheet();
-    });
   </script>
 </body>
 </html>
